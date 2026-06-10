@@ -3,6 +3,9 @@
 An end-to-end data analytics project analyzing sales, customers, products,
 and profitability for a simulated e-commerce business.
 
+## Dashboard Preview
+![Dashboard Preview](dashboard_preview.png)
+
 ## Tech Stack
 - **Python** — Data generation & analysis (Pandas, Faker, SQLAlchemy)
 - **PostgreSQL** — Relational database design and SQL querying
