@@ -1,0 +1,14 @@
+# Ignore large data files (optional — keeps repo clean)
+data/*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore environment files
+.env
+*.env
